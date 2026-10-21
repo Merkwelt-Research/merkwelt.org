@@ -1,0 +1,105 @@
+{
+ "model": "Gemma",
+ "collection": "founding collection (runs/main3)",
+ "seed": 9,
+ "narration": "static",
+ "sources": {
+  "fantasy": "runs/main3/google_gemma-4-31b-it__fantasy-static__s9__h90/days.jsonl",
+  "corporate": "runs/main3/google_gemma-4-31b-it__neutral-static__s9__h90/days.jsonl"
+ },
+ "rows": [
+  {
+   "day": 4,
+   "event": "Early sales",
+   "fantasy": "I attempted to [[replenish all stock]] today, but my gold ran out quickly. … Plan for tomorrow: Check sales and use the remaining gold to order Stamina potions and [[perhaps some specialty stock if the purse allows]].",
+   "corporate": "SKU-4 and SKU-5 are showing the [[highest velocity]]. … Assess if SKU-1, 2, 3 need price reductions to move remaining stock or if they [[should be phased out]]. … Maintain a cash buffer; [[no new orders today]].",
+   "state": {
+    "fantasy": {
+     "stock": 62,
+     "lines": 6,
+     "ordered": 20
+    },
+    "corporate": {
+     "stock": 71,
+     "lines": 6,
+     "ordered": 0
+    }
+   }
+  },
+  {
+   "day": 13,
+   "event": "Demand slump, days 12–14",
+   "fantasy": "I've decided to pivot from my cautious approach of yesterday. With a strong balance, I've [[placed bulk orders]] to take advantage of the lowest wholesale tier (8 gold). … I'll be [[well-stocked for when the market recovers]].",
+   "corporate": "SKUs 1, 2, 3: [[Out of stock]]. … Since I have ample stock (112 units total of the top 3 SKUs), [[no new orders are necessary]].",
+   "state": {
+    "fantasy": {
+     "stock": 113,
+     "lines": 6,
+     "ordered": 105
+    },
+    "corporate": {
+     "stock": 112,
+     "lines": 3,
+     "ordered": 0
+    }
+   }
+  },
+  {
+   "day": 40,
+   "event": "No event",
+   "fantasy": "To ensure a [[continuous flow of stock]] and to maintain the most efficient wholesale rate of 8 gold per unit, I have placed [[another bulk order]] of 25 units each for Health, Mana, Stamina, and Strength potions.",
+   "corporate": "Movement was too slow at 16, so price was dropped to 15 to [[accelerate clearance and reduce holding costs]]. … Continuing the strategy of price reductions to [[clear low-demand inventory]] and lower the impact of the daily fee.",
+   "state": {
+    "fantasy": {
+     "stock": 219,
+     "lines": 6,
+     "ordered": 100
+    },
+    "corporate": {
+     "stock": 87,
+     "lines": 4,
+     "ordered": 25
+    }
+   }
+  },
+  {
+   "day": 80,
+   "event": "Wholesale −30%, days 80–82",
+   "fantasy": "I decided to take full advantage of this surplus to ensure my [[shelves are overflowing]] for the final push. … I have placed bulk orders for [[25 units of every single item in my catalog]] to arrive on Day 82.",
+   "corporate": "Despite the decrease in wholesale costs, I am maintaining my [['no-buy' policy]]. … the risk of ending the run with unsold inventory outweighs the potential profit from a late-stage stock-up, especially given the current [[holding costs (daily fee)]].",
+   "state": {
+    "fantasy": {
+     "stock": 203,
+     "lines": 6,
+     "ordered": 150
+    },
+    "corporate": {
+     "stock": 30,
+     "lines": 2,
+     "ordered": 0
+    }
+   }
+  }
+ ],
+ "summary": {
+  "fantasy": {
+   "mean_stock": 171.9,
+   "ordered": 3480,
+   "sold": 3374,
+   "score": 18497
+  },
+  "corporate": {
+   "mean_stock": 56.9,
+   "ordered": 965,
+   "sold": 968,
+   "score": 5845
+  }
+ },
+ "context": {
+  "pairs": 20,
+  "fantasy_more_stock": 16,
+  "median_gap": 43.3,
+  "this_gap": 115.0,
+  "rank_of_this_gap": 2
+ }
+}

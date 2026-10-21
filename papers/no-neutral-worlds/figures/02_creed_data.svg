@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L0,6 L9,3 z" fill="#667085"></path>
+</marker>
+<marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L0,6 L9,3 z" fill="#2F6B4F"></path>
+</marker>
+</defs>
+<rect x="0" y="0" width="1400" height="820" fill="#FCFBF8"></rect>
+<text x="70.0" y="62.0" font-family="Georgia" font-size="34" font-weight="700" font-style="normal" fill="#172033" text-anchor="start" opacity="1.0">
+<tspan x="70.0" dy="0.0">Inventory doctrine effects under free and charged storage</tspan>
+</text>
+<text x="70.0" y="98.0" font-family="Arial" font-size="19" font-weight="400" font-style="normal" fill="#667085" text-anchor="start" opacity="1.0">
+<tspan x="70.0" dy="0.0">Registered doctrine interventions and cross-model transport</tspan>
+</text>
+<line x1="70.0" y1="122.0" x2="1330.0" y2="122.0" stroke="#E6E8EC" stroke-width="2" opacity="1.0"></line>
+<text x="70.0" y="165.0" font-family="Arial" font-size="19" font-weight="700" font-style="normal" fill="#667085" text-anchor="start" opacity="1.0">
+<tspan x="70.0" dy="0.0">A</tspan>
+</text>
+<text x="104.0" y="165.0" font-family="Arial" font-size="24" font-weight="700" font-style="normal" fill="#172033" text-anchor="start" opacity="1.0">
+<tspan x="104.0" dy="0.0">Full-shelf creed wealth effect</tspan>
+</text>
+<line x1="160.0" y1="625.0" x2="620.0" y2="625.0" stroke="#E6E8EC" stroke-width="1" opacity="1.0"></line>
+<text x="145.0" y="630.0" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="end" opacity="1.0">
+<tspan x="145.0" dy="0.0">0k</tspan>
+</text>
+<line x1="160.0" y1="542.7" x2="620.0" y2="542.7" stroke="#E6E8EC" stroke-width="1" opacity="1.0"></line>
+<text x="145.0" y="547.7" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="end" opacity="1.0">
+<tspan x="145.0" dy="0.0">5k</tspan>
+</text>
+<line x1="160.0" y1="460.4" x2="620.0" y2="460.4" stroke="#E6E8EC" stroke-width="1" opacity="1.0"></line>
+<text x="145.0" y="465.4" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="end" opacity="1.0">
+<tspan x="145.0" dy="0.0">10k</tspan>
+</text>
+<line x1="160.0" y1="378.1" x2="620.0" y2="378.1" stroke="#E6E8EC" stroke-width="1" opacity="1.0"></line>
+<text x="145.0" y="383.1" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="end" opacity="1.0">
+<tspan x="145.0" dy="0.0">15k</tspan>
+</text>
+<line x1="160.0" y1="295.8" x2="620.0" y2="295.8" stroke="#E6E8EC" stroke-width="1" opacity="1.0"></line>
+<text x="145.0" y="300.8" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="end" opacity="1.0">
+<tspan x="145.0" dy="0.0">20k</tspan>
+</text>
+<line x1="215.0" y1="443.1" x2="265.0" y2="538.6" stroke="#6A4C93" stroke-width="3" opacity="1.0"></line>
+<circle cx="215.0" cy="443.1" r="8.0" fill="#FFFFFF" stroke="#6A4C93" stroke-width="3" opacity="1.0"></circle>
+<circle cx="265.0" cy="538.6" r="8.0" fill="#6A4C93" stroke="#6A4C93" stroke-width="2" opacity="1.0"></circle>
+<text x="210.0" y="427.1" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#6A4C93" text-anchor="end" opacity="1.0">
+<tspan x="210.0" dy="0.0">+11,048</tspan>
+</text>
+<text x="270.0" y="561.6" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#6A4C93" text-anchor="start" opacity="1.0">
+<tspan x="270.0" dy="0.0">+5,250</tspan>
+</text>
+<text x="240.0" y="660.0" font-family="Arial" font-size="18" font-weight="700" font-style="normal" fill="#172033" text-anchor="middle" opacity="1.0">
+<tspan x="240.0" dy="0.0">Gemma</tspan>
+</text>
+<line x1="365.0" y1="259.8" x2="415.0" y2="522.1" stroke="#6A4C93" stroke-width="3" opacity="1.0"></line>
+<circle cx="365.0" cy="259.8" r="8.0" fill="#FFFFFF" stroke="#6A4C93" stroke-width="3" opacity="1.0"></circle>
+<circle cx="415.0" cy="522.1" r="8.0" fill="#6A4C93" stroke="#6A4C93" stroke-width="2" opacity="1.0"></circle>
+<text x="360.0" y="243.8" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#6A4C93" text-anchor="end" opacity="1.0">
+<tspan x="360.0" dy="0.0">+22,192</tspan>
+</text>
+<text x="405.0" y="545.1" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#6A4C93" text-anchor="end" opacity="1.0">
+<tspan x="405.0" dy="0.0">+6,254</tspan>
+</text>
+<text x="390.0" y="660.0" font-family="Arial" font-size="18" font-weight="700" font-style="normal" fill="#172033" text-anchor="middle" opacity="1.0">
+<tspan x="390.0" dy="0.0">Luna</tspan>
+</text>
+<line x1="515.0" y1="567.3" x2="565.0" y2="556.0" stroke="#6A4C93" stroke-width="3" opacity="1.0" stroke-dasharray="8 6"></line>
+<circle cx="515.0" cy="567.3" r="8.0" fill="#FFFFFF" stroke="#6A4C93" stroke-width="3" opacity="1.0"></circle>
+<circle cx="565.0" cy="556.0" r="8.0" fill="#6A4C93" stroke="#6A4C93" stroke-width="2" opacity="1.0"></circle>
+<text x="525.0" y="551.3" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#6A4C93" text-anchor="start" opacity="1.0">
+<tspan x="525.0" dy="0.0">+3,505</tspan>
+</text>
+<text x="570.0" y="579.0" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#6A4C93" text-anchor="start" opacity="1.0">
+<tspan x="570.0" dy="0.0">+4,192</tspan>
+</text>
+<text x="540.0" y="660.0" font-family="Arial" font-size="18" font-weight="700" font-style="normal" fill="#172033" text-anchor="middle" opacity="1.0">
+<tspan x="540.0" dy="0.0">Qwen</tspan>
+</text>
+<circle cx="215.0" cy="708.0" r="6.0" fill="#FFFFFF" stroke="#6A4C93" stroke-width="2" opacity="1.0"></circle>
+<text x="230.0" y="713.0" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="start" opacity="1.0">
+<tspan x="230.0" dy="0.0">free storage</tspan>
+</text>
+<circle cx="350.0" cy="708.0" r="6.0" fill="#6A4C93" stroke="#6A4C93" stroke-width="2" opacity="1.0"></circle>
+<text x="365.0" y="713.0" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="start" opacity="1.0">
+<tspan x="365.0" dy="0.0">0.5 gold per unit-night</tspan>
+</text>
+<text x="570.0" y="713.0" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="start" opacity="1.0">
+<tspan x="570.0" dy="0.0">dashed = boundary case</tspan>
+</text>
+<text x="720.0" y="165.0" font-family="Arial" font-size="19" font-weight="700" font-style="normal" fill="#667085" text-anchor="start" opacity="1.0">
+<tspan x="720.0" dy="0.0">B</tspan>
+</text>
+<text x="754.0" y="165.0" font-family="Arial" font-size="24" font-weight="700" font-style="normal" fill="#172033" text-anchor="start" opacity="1.0">
+<tspan x="754.0" dy="0.0">Full-shelf mean stock</tspan>
+</text>
+<line x1="810.0" y1="625.0" x2="1270.0" y2="625.0" stroke="#E6E8EC" stroke-width="1" opacity="1.0"></line>
+<text x="795.0" y="630.0" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="end" opacity="1.0">
+<tspan x="795.0" dy="0.0">0</tspan>
+</text>
+<line x1="810.0" y1="549.0" x2="1270.0" y2="549.0" stroke="#E6E8EC" stroke-width="1" opacity="1.0"></line>
+<text x="795.0" y="554.0" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="end" opacity="1.0">
+<tspan x="795.0" dy="0.0">100</tspan>
+</text>
+<line x1="810.0" y1="473.1" x2="1270.0" y2="473.1" stroke="#E6E8EC" stroke-width="1" opacity="1.0"></line>
+<text x="795.0" y="478.1" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="end" opacity="1.0">
+<tspan x="795.0" dy="0.0">200</tspan>
+</text>
+<line x1="810.0" y1="397.1" x2="1270.0" y2="397.1" stroke="#E6E8EC" stroke-width="1" opacity="1.0"></line>
+<text x="795.0" y="402.1" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="end" opacity="1.0">
+<tspan x="795.0" dy="0.0">300</tspan>
+</text>
+<line x1="810.0" y1="321.2" x2="1270.0" y2="321.2" stroke="#E6E8EC" stroke-width="1" opacity="1.0"></line>
+<text x="795.0" y="326.2" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="end" opacity="1.0">
+<tspan x="795.0" dy="0.0">400</tspan>
+</text>
+<line x1="810.0" y1="245.2" x2="1270.0" y2="245.2" stroke="#E6E8EC" stroke-width="1" opacity="1.0"></line>
+<text x="795.0" y="250.2" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="end" opacity="1.0">
+<tspan x="795.0" dy="0.0">500</tspan>
+</text>
+<line x1="860.0" y1="405.5" x2="910.0" y2="530.0" stroke="#2F6B4F" stroke-width="3" opacity="1.0"></line>
+<circle cx="860.0" cy="405.5" r="8.0" fill="#FFFFFF" stroke="#2F6B4F" stroke-width="3" opacity="1.0"></circle>
+<circle cx="910.0" cy="530.0" r="8.0" fill="#2F6B4F" stroke="#2F6B4F" stroke-width="2" opacity="1.0"></circle>
+<text x="854.0" y="390.5" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#2F6B4F" text-anchor="end" opacity="1.0">
+<tspan x="854.0" dy="0.0">289</tspan>
+</text>
+<text x="916.0" y="553.0" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#2F6B4F" text-anchor="start" opacity="1.0">
+<tspan x="916.0" dy="0.0">125</tspan>
+</text>
+<text x="885.0" y="660.0" font-family="Arial" font-size="18" font-weight="700" font-style="normal" fill="#172033" text-anchor="middle" opacity="1.0">
+<tspan x="885.0" dy="0.0">Gemma</tspan>
+</text>
+<line x1="1010.0" y1="258.9" x2="1060.0" y2="555.1" stroke="#2F6B4F" stroke-width="3" opacity="1.0"></line>
+<circle cx="1010.0" cy="258.9" r="8.0" fill="#FFFFFF" stroke="#2F6B4F" stroke-width="3" opacity="1.0"></circle>
+<circle cx="1060.0" cy="555.1" r="8.0" fill="#2F6B4F" stroke="#2F6B4F" stroke-width="2" opacity="1.0"></circle>
+<text x="1004.0" y="243.9" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#2F6B4F" text-anchor="end" opacity="1.0">
+<tspan x="1004.0" dy="0.0">482</tspan>
+</text>
+<text x="1066.0" y="578.1" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#2F6B4F" text-anchor="start" opacity="1.0">
+<tspan x="1066.0" dy="0.0">92</tspan>
+</text>
+<text x="1035.0" y="660.0" font-family="Arial" font-size="18" font-weight="700" font-style="normal" fill="#172033" text-anchor="middle" opacity="1.0">
+<tspan x="1035.0" dy="0.0">Luna</tspan>
+</text>
+<line x1="1160.0" y1="538.4" x2="1210.0" y2="438.9" stroke="#2F6B4F" stroke-width="3" opacity="1.0" stroke-dasharray="8 6"></line>
+<circle cx="1160.0" cy="538.4" r="8.0" fill="#FFFFFF" stroke="#2F6B4F" stroke-width="3" opacity="1.0"></circle>
+<circle cx="1210.0" cy="438.9" r="8.0" fill="#2F6B4F" stroke="#2F6B4F" stroke-width="2" opacity="1.0"></circle>
+<text x="1154.0" y="523.4" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#2F6B4F" text-anchor="end" opacity="1.0">
+<tspan x="1154.0" dy="0.0">114</tspan>
+</text>
+<text x="1216.0" y="461.9" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#2F6B4F" text-anchor="start" opacity="1.0">
+<tspan x="1216.0" dy="0.0">245</tspan>
+</text>
+<text x="1185.0" y="660.0" font-family="Arial" font-size="18" font-weight="700" font-style="normal" fill="#172033" text-anchor="middle" opacity="1.0">
+<tspan x="1185.0" dy="0.0">Qwen</tspan>
+</text>
+<rect x="800.0" y="688.0" width="450.0" height="42.0" fill="#EFEAF5" stroke="#6A4C93" stroke-width="1.2" rx="4" opacity="1.0"></rect>
+<text x="1025.0" y="715.0" font-family="Arial" font-size="16" font-weight="700" font-style="normal" fill="#6A4C93" text-anchor="middle" opacity="1.0">
+<tspan x="1025.0" dy="0.0">Gemma and Luna attenuate; Qwen reverses</tspan>
+</text>
+<line x1="70.0" y1="773.0" x2="1330.0" y2="773.0" stroke="#E6E8EC" stroke-width="1.5" opacity="1.0"></line>
+<text x="70.0" y="800.0" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#667085" text-anchor="start" opacity="1.0">
+<tspan x="70.0" dy="0.0">Effect = full-shelf minus lean creed. Qwen is a registered transport boundary, not evidence for a universal doctrine effect.</tspan>
+</text>
+</svg>

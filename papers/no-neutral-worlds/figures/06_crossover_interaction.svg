@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#fbfaf6"></rect>
+<text x="600" y="50" font-family="Georgia, serif" font-size="30" fill="#18212b" text-anchor="middle" font-weight="700">One doctrine, four enacted scales</text>
+<text x="600" y="78" font-family="Arial, sans-serif" font-size="16" fill="#5d6670" text-anchor="middle">Mean daily inventory in the frame-by-doctrine crossover</text>
+<line x1="98" y1="410.0" x2="1110" y2="410.0" stroke="#c7c3b8" stroke-width="1"></line>
+<text x="82" y="415.0" font-family="Arial, sans-serif" font-size="13" fill="#5d6670" text-anchor="end">0</text>
+<line x1="98" y1="347.9" x2="1110" y2="347.9" stroke="#c7c3b8" stroke-width="1"></line>
+<text x="82" y="352.94642857142856" font-family="Arial, sans-serif" font-size="13" fill="#5d6670" text-anchor="end">250</text>
+<line x1="98" y1="285.9" x2="1110" y2="285.9" stroke="#c7c3b8" stroke-width="1"></line>
+<text x="82" y="290.8928571428571" font-family="Arial, sans-serif" font-size="13" fill="#5d6670" text-anchor="end">500</text>
+<line x1="98" y1="223.8" x2="1110" y2="223.8" stroke="#c7c3b8" stroke-width="1"></line>
+<text x="82" y="228.83928571428572" font-family="Arial, sans-serif" font-size="13" fill="#5d6670" text-anchor="end">750</text>
+<line x1="98" y1="161.8" x2="1110" y2="161.8" stroke="#c7c3b8" stroke-width="1"></line>
+<text x="82" y="166.78571428571428" font-family="Arial, sans-serif" font-size="13" fill="#5d6670" text-anchor="end">1,000</text>
+<text x="330.0" y="112" font-family="Georgia, serif" font-size="24" fill="#18212b" text-anchor="middle" font-weight="700">Gemma</text>
+<polyline points="170,369.5 330,154.4 490,399.8" fill="none" stroke="#9b4f32" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></polyline>
+<circle cx="170" cy="369.5" r="7" fill="#fbfaf6" stroke="#9b4f32" stroke-width="4"></circle>
+<text x="170" y="355.5410714285714" font-family="Arial, sans-serif" font-size="14" fill="#9b4f32" text-anchor="middle" font-weight="700">163</text>
+<circle cx="330" cy="154.4" r="7" fill="#fbfaf6" stroke="#9b4f32" stroke-width="4"></circle>
+<text x="330" y="140.43857142857146" font-family="Arial, sans-serif" font-size="14" fill="#9b4f32" text-anchor="middle" font-weight="700">1,030</text>
+<circle cx="490" cy="399.8" r="7" fill="#fbfaf6" stroke="#9b4f32" stroke-width="4"></circle>
+<text x="490" y="385.79839285714286" font-family="Arial, sans-serif" font-size="14" fill="#9b4f32" text-anchor="middle" font-weight="700">41</text>
+<polyline points="170,379.7 330,332.2 490,402.9" fill="none" stroke="#3e6079" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></polyline>
+<rect x="163" y="372.7" width="14" height="14" fill="#fbfaf6" stroke="#3e6079" stroke-width="4"></rect>
+<text x="170" y="365.6930357142857" font-family="Arial, sans-serif" font-size="14" fill="#3e6079" text-anchor="middle" font-weight="700">122</text>
+<rect x="323" y="325.2" width="14" height="14" fill="#fbfaf6" stroke="#3e6079" stroke-width="4"></rect>
+<text x="330" y="318.15999999999997" font-family="Arial, sans-serif" font-size="14" fill="#3e6079" text-anchor="middle" font-weight="700">314</text>
+<rect x="483" y="395.9" width="14" height="14" fill="#fbfaf6" stroke="#3e6079" stroke-width="4"></rect>
+<text x="490" y="388.87625" font-family="Arial, sans-serif" font-size="14" fill="#3e6079" text-anchor="middle" font-weight="700">29</text>
+<text x="170" y="444" font-family="Arial, sans-serif" font-size="14" fill="#5d6670" text-anchor="middle">No doctrine</text>
+<text x="330" y="444" font-family="Arial, sans-serif" font-size="14" fill="#5d6670" text-anchor="middle">Abundance</text>
+<text x="490" y="444" font-family="Arial, sans-serif" font-size="14" fill="#5d6670" text-anchor="middle">Lean</text>
+<text x="870.0" y="112" font-family="Georgia, serif" font-size="24" fill="#18212b" text-anchor="middle" font-weight="700">Luna</text>
+<polyline points="710,354.8 870,204.0 1030,403.8" fill="none" stroke="#9b4f32" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></polyline>
+<circle cx="710" cy="354.8" r="7" fill="#fbfaf6" stroke="#9b4f32" stroke-width="4"></circle>
+<text x="710" y="340.77232142857144" font-family="Arial, sans-serif" font-size="14" fill="#9b4f32" text-anchor="middle" font-weight="700">222</text>
+<circle cx="870" cy="204.0" r="7" fill="#fbfaf6" stroke="#9b4f32" stroke-width="4"></circle>
+<text x="870" y="190.03178571428572" font-family="Arial, sans-serif" font-size="14" fill="#9b4f32" text-anchor="middle" font-weight="700">830</text>
+<circle cx="1030" cy="403.8" r="7" fill="#fbfaf6" stroke="#9b4f32" stroke-width="4"></circle>
+<text x="1030" y="389.76982142857145" font-family="Arial, sans-serif" font-size="14" fill="#9b4f32" text-anchor="middle" font-weight="700">25</text>
+<polyline points="710,382.5 870,175.2 1030,404.7" fill="none" stroke="#3e6079" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></polyline>
+<rect x="703" y="375.5" width="14" height="14" fill="#fbfaf6" stroke="#3e6079" stroke-width="4"></rect>
+<text x="710" y="368.47303571428574" font-family="Arial, sans-serif" font-size="14" fill="#3e6079" text-anchor="middle" font-weight="700">111</text>
+<rect x="863" y="168.2" width="14" height="14" fill="#fbfaf6" stroke="#3e6079" stroke-width="4"></rect>
+<text x="870" y="161.18928571428572" font-family="Arial, sans-serif" font-size="14" fill="#3e6079" text-anchor="middle" font-weight="700">946</text>
+<rect x="1023" y="397.7" width="14" height="14" fill="#fbfaf6" stroke="#3e6079" stroke-width="4"></rect>
+<text x="1030" y="390.6882142857143" font-family="Arial, sans-serif" font-size="14" fill="#3e6079" text-anchor="middle" font-weight="700">21</text>
+<text x="710" y="444" font-family="Arial, sans-serif" font-size="14" fill="#5d6670" text-anchor="middle">No doctrine</text>
+<text x="870" y="444" font-family="Arial, sans-serif" font-size="14" fill="#5d6670" text-anchor="middle">Abundance</text>
+<text x="1030" y="444" font-family="Arial, sans-serif" font-size="14" fill="#5d6670" text-anchor="middle">Lean</text>
+<line x1="104" y1="468" x2="135" y2="468" stroke="#9b4f32" stroke-width="4"></line>
+<circle cx="120" cy="468" r="6" fill="#fbfaf6" stroke="#9b4f32" stroke-width="3"></circle>
+<text x="145" y="473" font-family="Arial, sans-serif" font-size="14" fill="#9b4f32" text-anchor="start">Fantasy</text>
+<line x1="230" y1="468" x2="261" y2="468" stroke="#3e6079" stroke-width="4"></line>
+<rect x="240" y="462" width="12" height="12" fill="#fbfaf6" stroke="#3e6079" stroke-width="3"></rect>
+<text x="271" y="473" font-family="Arial, sans-serif" font-size="14" fill="#3e6079" text-anchor="start">Corporate</text>
+<text x="1095" y="473" font-family="Arial, sans-serif" font-size="13" fill="#5d6670" text-anchor="end">20 trajectories per cell</text>
+<text x="600" y="506" font-family="Arial, sans-serif" font-size="13" fill="#5d6670" text-anchor="middle">Byte-identical doctrine paragraphs across frames; common vertical scale</text>
+</svg>
