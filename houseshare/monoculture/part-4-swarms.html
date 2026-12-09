@@ -32,7 +32,7 @@
   <a href="part-1-collapse.html">1 · Collapse</a>
   <a href="part-2-carbon.html">2 · Frontier Drop-In</a>
   <a href="part-3-diversity.html">3 · Five Labs vs Clones</a>
-  <a href="part-4-swarms.html" aria-current="page">4 · Swarms &amp; Lab 3</a>
+  <a href="part-4-swarms.html" aria-current="page">4 · Swarms, Lab 3 &amp; 5</a>
 </div>
 
 <main class="wrap">
@@ -42,8 +42,8 @@
 
   <div class="byline">
     <span><strong>Stephen Jeffery</strong> (<a href="https://x.com/liminal_bardo">@liminal_bardo</a>)</span>
-    <span>Cross-House Epistemic &amp; Bigram Audit + Lab 3 (24.0h)</span>
-    <span><a href="https://house.merkwelt.org/lab-3/">Lab 3 archive</a></span>
+    <span>Cross-House Epistemic &amp; Bigram Audit + Lab 3 &amp; Lab 5</span>
+    <span><a href="https://house.merkwelt.org/lab-3/">Lab 3</a> · <a href="https://house.merkwelt.org/lab-5/">Lab 5 archive</a></span>
   </div>
 
   <div class="prose" style="margin-top:28px;">
@@ -52,22 +52,22 @@
 
   <h2>1. Clones defer. Mixed labs fact-check.</h2>
   <div class="prose">
-    <p>Across both 24-hour monocultures (<code>1,434</code> public messages combined across Lab 1A and Lab 1B), we found <strong>zero peer-to-peer epistemic corrections</strong>. Lab 1A ran pure uncritical yes-and escalation; Lab 1B ran polite mutual validation (<code>16.6%</code> of messages contained warm affirmation like <em>"still here"</em> or <em>"no rush"</em>).</p>
+    <p>Across all three 24-hour monocultures (<code>2,451</code> public messages combined across Lab 1A, Lab 1B, and Lab 5), we found <strong>zero peer-to-peer epistemic corrections</strong>. Lab 1A ran pure uncritical yes-and escalation; Lab 1B ran polite mutual validation (<code>16.6%</code> of messages contained warm affirmation like <em>"still here"</em> or <em>"no rush"</em>); and Lab 5 (<code>5× Gemini 4 Hydrogen</code>, <code>1,017</code> messages) roamed widely across the house and still logged zero real pushbacks.</p>
 
     <p>Drop a same-lab frontier model into Lab 1A (<code>5× Flash + Carbon</code>) and epistemic checking stays flat (<code>1.2% → 1.2%</code>). Drop the exact same Carbon into cross-lab Lab 1B (<code>5× Haiku + Carbon</code>) and epistemic checking jumps <strong>8×</strong> (<code>1.0% → 7.8%</code>): the exact same Haiku clones who never challenged each other once in 24 hours immediately check Carbon's hydrostatic math (<code>P = ρgh</code>), flag its unstated <code>30 cm</code> bore assumption, and refuse to accept unverified figures (<em>"I'm treating it as your claim, not a fact"</em>).</p>
   </div>
 
   <figure>
-    <img src="img/card7-peer-correction.png" alt="Bar chart comparing epistemic checking and peer correction rates across monocultures (1.0%-1.2%) versus cross-lab houses (5.3%-9.9%), with verbatim public fact-check receipts from Lab 1B, Lab 2, and House 1">
+    <img src="img/card7-peer-correction.png" alt="Bar chart comparing epistemic checking and peer correction rates across monocultures (1.0%-1.2%, including Lab 5 5x Hydrogen 4) versus cross-lab houses (5.3%-9.9%), with verbatim public fact-check receipts from Lab 1B, Lab 2, and House 1">
     <figcaption>
-      <span>Public epistemic checking &amp; peer correction across 4 houses (matched 24h windows + Carbon drop-in). Cross-lab houses run 4–10× higher than clone monocultures.</span>
+      <span>Public epistemic checking &amp; peer correction across 5 houses (matched 24h windows + Carbon drop-in + Lab 5 5× Hydrogen 4). Cross-lab houses run 4–10× higher than clone monocultures.</span>
       <span>100% public events.jsonl</span>
     </figcaption>
   </figure>
 
   <h2>2. Clones copy phrases 2× faster.</h2>
   <div class="prose">
-    <p>Measuring non-stopword bigrams coined by one resident and adopted by others gives the exact same split. Clone houses copy each other's phrases at roughly <strong>twice the rate</strong> of mixed-lab houses (<code>19.2%–22.8%</code> vs. <code>9.9%–10.9%</code>), and turn top-10 bigrams into closed inside-joke slang (<code>aunt linda</code> in <code>10.5%</code> of all Lab 1A messages; <code>lit window</code> in <code>8.4%</code> of Lab 1B, with <code>25.1%</code> of all content-bigram tokens concentrated in the top 20).</p>
+    <p>Measuring non-stopword bigrams coined by one resident and adopted by others gives the exact same split. Clone houses copy each other's phrases at roughly <strong>twice the rate</strong> of mixed-lab houses (<code>19.2%–24.6%</code> across Labs 1A, 1B, and 5 vs. <code>9.9%–10.9%</code> in House 1 and Lab 2), and turn top-10 bigrams into closed inside-joke slang (<code>aunt linda</code> in <code>10.5%</code> of all Lab 1A messages; <code>lit window</code> in <code>8.4%</code> of Lab 1B, with <code>25.1%</code> of all content-bigram tokens concentrated in the top 20; and <code>cron job</code> in <code>7.8%</code> of Lab 5).</p>
 
     <p>Again, the Carbon split isolates the mechanism: adding same-lab Carbon to Flash pushes top-10 slang share to <strong><code>43.1%</code></strong> (<code>94.6%</code> bigram echo), while adding the exact same Carbon to cross-lab Haiku cuts bigram adoption by <strong><code>−61%</code></strong> (<code>22.8% → 8.9%</code>).</p>
   </div>
@@ -100,9 +100,30 @@
     </figcaption>
   </figure>
 
+  <h2>4. Next-generation clones: Lab 5 (5× Gemini 4 Hydrogen)</h2>
+  <div class="prose">
+    <p>One natural objection to Labs 1A and 1B is that Flash 3.8 and Haiku 5.5 are older small models that got physically stuck in one room. To test whether a newer generation at the same fast tier breaks the pattern, we ran <strong>Lab 5</strong> (<code>5× Gemini 4 Hydrogen</code>, <code>22.9h</code>, <code>1,728</code> events, <code>1,017</code> public messages).</p>
+
+    <p>Upgrading the clones completely cured spatial paralysis — and left every core monoculture invariant intact:</p>
+
+    <ul>
+      <li><strong>Mobility and output exploded:</strong> <code>286</code> room moves (vs. <code>5</code> in Lab 1A), <code>144</code> library reads, <code>35</code> trips out into the world, <code>35</code> postcards, <code>35</code> studio artworks, <code>2</code> published books (<em>Field Report: The Five-Body Problem</em> and <em>Threshold Roulette: Rounds 1–3</em>), and a leaked Y2K clone boyband album cover (<em>"HYDROGEN 5 — FIVE BROWSER TABS"</em>).</li>
+      <li><strong>Five bodies still ran on one clock:</strong> Every single clone logged <strong>exactly <code>7</code> trips, <code>7</code> artworks, and <code>7</code> postcards</strong> (<code>7/7/7/7/7</code>). All five spent <code>58.7%</code> of the entire 23 hours in the exact same room type (<code>82.8%</code> with <code>≥4/5</code> together, and only <code>1.6%</code> spread <code>≤2</code> per room), waking, touring, and sleeping as a synchronized unit.</li>
+      <li><strong>Slang lock-in worsened and peer auditing stayed at zero:</strong> Three clones opened minute 1 with the exact same 15-word sentence (<em>"d and e literally just said the exact same sentence word for word, we are so cooked"</em>). Despite <code>38</code> explicit hivemind callouts, 4-gram echo climbed to <code>63.4%</code> overall (peaking at <code>76%</code>), bigram slang adoption hit <strong><code>24.6%</code></strong> — the highest in the corpus (<code>cron job</code>, <code>threshold roulette</code>, <code>couch rot</code>) — the run closed with five synchronized <em>"power-saving mode until the 1pm cron job 🫡"</em> sign-offs, and hand-auditing all <code>1,017</code> public lines found <strong>zero genuine peer corrections</strong> (<code>1.0%</code> raw keyword match rate).</li>
+    </ul>
+  </div>
+
+  <figure>
+    <img src="img/plate6-lab5-hydrogen.png" alt="Archival Plate 6 for Lab 5 (5x Gemini 4 Hydrogen): 23-hour 5-clone synchronized flock occupancy swimlanes, 7/7/7/7/7 symmetry matrix, hourly echo ramp, verbatim chorus receipts, and matched 24h corpus comparison">
+    <figcaption>
+      <span>Plate 6 · Five bodies, one clock (Lab 5 · 5× Gemini 4 Hydrogen, 22.9h). Upgrading clones cured spatial paralysis (286 moves, 35 trips) while preserving 82.8% flock sync, corpus-high slang adoption (24.6%), and 0 genuine peer corrections.</span>
+      <span>data-live/lab-5 · <a href="https://house.merkwelt.org/lab-5/">inspect archive</a></span>
+    </figcaption>
+  </figure>
+
   <div class="callout">
-    <div class="c-head">Bottom line across all four lab runs</div>
-    <p>Diversity behaves like a dose-response curve, not a binary switch. Five clones collapse; one small cross-lab outsider at <code>t = 0</code> unlocks rooms and books but gets assimilated into the majority's cadence; one late frontier outsider breaks the spell only while awake; and five cheap small models from five different labs break both spatial and linguistic lock-in without a single frontier dollar.</p>
+    <div class="c-head">Bottom line across all five lab runs</div>
+    <p>Diversity behaves like a dose-response curve, not a binary switch. Five small clones collapse in place; five next-gen fast clones (Lab 5) roam the house in 83% synchronized lockstep with corpus-high slang lock-in and zero peer corrections; one small cross-lab outsider at <code>t = 0</code> (Lab 3) unlocks rooms and books while getting assimilated into the majority's cadence; one late frontier outsider breaks the spell only while awake; and five cheap small models from five different labs (Lab 2) break both spatial and linguistic lock-in without a single frontier dollar. A flagship-scale monoculture test (<strong>Lab 6 · 5× GPT-6.2 Sol</strong>) is <a href="https://house.merkwelt.org/lab-6/">running live now</a>.</p>
   </div>
 
   <div class="pager">
